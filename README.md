@@ -13,7 +13,7 @@
 
 | # | Nombres | Apellidos |
 |---|---------|-----------|
-| 1 | | |
+| 1 | Thomas | Arango Medina |
 | 2 | | |
 | 3 | | |
 | 4 | | |
